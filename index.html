@@ -1,0 +1,1314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="MS Minérios do Brasil – Double-washed silica sand and aggregates for civil construction. 99% organic material removal. 16+ years of operations in Santa Catarina, Brazil."/>
+<meta name="keywords" content="Brazilian mining company, silica sand Brazil, mineral extraction Santa Catarina, Brazil mining investment, areia quartzosa Brasil, MS Minérios investor relations"/>
+<meta property="og:title" content="MS Minérios do Brasil – Mineral Extraction & Investment"/>
+<meta property="og:description" content="16+ years extracting high-quality minerals in Santa Catarina, Brazil. Fully licensed, CREA-SC certified operations serving international markets."/>
+<meta property="og:type" content="website"/>
+<title>MS Minérios do Brasil – Mineral Extraction | Investor Relations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --green-dark:#353F34;
+  --green-mid:#4a5a48;
+  --green-lime:#9AB63F;
+  --green-light:#EBF5EA;
+  --white:#FEFEFE;
+  --sand:#f5f0e8;
+  --sand-dark:#e8e0cc;
+  --text-dark:#1a1f19;
+  --text-mid:#3d4a3b;
+  --text-muted:#6b7a69;
+  --gold:#c8a84b;
+}
+html{scroll-behavior:smooth}
+body{
+  font-family:'DM Sans',sans-serif;
+  background:var(--white);
+  color:var(--text-dark);
+  overflow-x:hidden;
+}
+
+/* NAV */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:1.2rem 4rem;
+  background:rgba(53,63,52,0.96);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(154,182,63,0.2);
+}
+.nav-logo{display:flex;align-items:center;gap:0.8rem}
+.nav-logo img{height:44px;filter:brightness(0) invert(1)}
+.nav-links{display:flex;align-items:center;gap:2.5rem}
+.nav-links a{
+  color:rgba(255,255,255,0.8);
+  text-decoration:none;
+  font-size:0.85rem;
+  font-weight:500;
+  letter-spacing:0.08em;
+  text-transform:uppercase;
+  transition:color 0.2s;
+}
+.nav-links a:hover{color:var(--green-lime)}
+.lang-switcher{display:flex;gap:0.4rem}
+.lang-btn{
+  background:none;border:1px solid rgba(154,182,63,0.4);
+  color:rgba(255,255,255,0.7);
+  padding:0.3rem 0.6rem;font-size:0.75rem;
+  border-radius:4px;cursor:pointer;
+  font-family:'DM Sans',sans-serif;
+  transition:all 0.2s;
+}
+.lang-btn.active,.lang-btn:hover{
+  background:var(--green-lime);
+  border-color:var(--green-lime);
+  color:var(--green-dark);
+  font-weight:600;
+}
+
+/* HERO */
+.hero{
+  min-height:100vh;
+  display:flex;flex-direction:column;justify-content:flex-end;
+  position:relative;
+  background:var(--green-dark);
+  overflow:hidden;
+  padding:8rem 4rem 5rem;
+}
+.hero-bg{
+  position:absolute;inset:0;
+  background:linear-gradient(160deg,#1a2119 0%,#353F34 40%,#2a3828 100%);
+}
+.hero-img-mosaic{
+  position:absolute;inset:0;
+  display:grid;
+  grid-template-columns:1fr 1fr 1fr;
+  grid-template-rows:1fr 1fr;
+  opacity:0.22;
+  gap:2px;
+}
+.hero-img-mosaic div{overflow:hidden}
+.hero-img-mosaic div img{width:100%;height:100%;object-fit:cover}
+.hero-overlay{
+  position:absolute;inset:0;
+  background:linear-gradient(to right, rgba(26,33,25,0.92) 40%, rgba(26,33,25,0.4) 100%);
+}
+.hero-content{position:relative;z-index:2;max-width:700px}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:0.6rem;
+  font-size:0.78rem;letter-spacing:0.18em;text-transform:uppercase;
+  color:var(--green-lime);font-weight:600;margin-bottom:1.5rem;
+}
+.hero-eyebrow::before{
+  content:'';display:block;width:32px;height:1px;background:var(--green-lime);
+}
+.hero h1{
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(3rem,6vw,5.5rem);
+  font-weight:300;
+  line-height:1.08;
+  color:var(--white);
+  margin-bottom:1.5rem;
+  letter-spacing:-0.01em;
+}
+.hero h1 em{font-style:italic;color:var(--green-lime)}
+.hero-desc{
+  font-size:1.05rem;color:rgba(255,255,255,0.72);
+  line-height:1.7;max-width:520px;margin-bottom:2.5rem;
+}
+.hero-ctas{display:flex;gap:1rem;flex-wrap:wrap}
+.btn-primary{
+  display:inline-flex;align-items:center;gap:0.5rem;
+  background:var(--green-lime);color:var(--green-dark);
+  padding:0.9rem 2rem;border-radius:4px;
+  font-weight:600;font-size:0.9rem;letter-spacing:0.04em;
+  text-decoration:none;border:none;cursor:pointer;
+  transition:all 0.2s;
+}
+.btn-primary:hover{background:#b2d047;transform:translateY(-1px)}
+.btn-outline{
+  display:inline-flex;align-items:center;gap:0.5rem;
+  border:1px solid rgba(255,255,255,0.35);color:var(--white);
+  padding:0.9rem 2rem;border-radius:4px;
+  font-weight:500;font-size:0.9rem;
+  text-decoration:none;background:none;cursor:pointer;
+  transition:all 0.2s;
+}
+.btn-outline:hover{border-color:var(--green-lime);color:var(--green-lime)}
+.hero-stats{
+  position:relative;z-index:2;
+  display:flex;gap:3rem;margin-top:4rem;
+  padding-top:2.5rem;
+  border-top:1px solid rgba(255,255,255,0.12);
+}
+.hero-stat-num{
+  font-family:'Cormorant Garamond',serif;
+  font-size:2.6rem;font-weight:600;color:var(--green-lime);
+  line-height:1;
+}
+.hero-stat-label{
+  font-size:0.8rem;color:rgba(255,255,255,0.55);
+  letter-spacing:0.05em;margin-top:0.3rem;
+  text-transform:uppercase;
+}
+
+/* SECTION COMMONS */
+section{padding:6rem 4rem}
+.section-tag{
+  font-size:0.75rem;letter-spacing:0.16em;text-transform:uppercase;
+  color:var(--green-lime);font-weight:600;margin-bottom:0.8rem;
+  display:flex;align-items:center;gap:0.5rem;
+}
+.section-tag::before{content:'';display:block;width:24px;height:1px;background:var(--green-lime)}
+h2.section-title{
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(2rem,4vw,3.2rem);
+  font-weight:400;color:var(--green-dark);
+  line-height:1.15;margin-bottom:1.2rem;
+}
+h2.section-title em{font-style:italic;color:var(--green-lime)}
+.section-lead{
+  font-size:1.05rem;color:var(--text-muted);
+  line-height:1.75;max-width:580px;
+}
+
+/* ABOUT */
+.about{background:var(--sand);display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+.about-images{
+  display:grid;grid-template-columns:1fr 1fr;gap:0.8rem;
+  height:520px;
+}
+.about-images img{
+  width:100%;height:100%;object-fit:cover;border-radius:4px;
+}
+.about-images .img-tall{grid-row:span 2}
+.about-text .features{
+  display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:2.5rem;
+}
+.feature-card{
+  background:var(--white);border-radius:4px;
+  padding:1.2rem;border-left:3px solid var(--green-lime);
+}
+.feature-card h4{
+  font-size:0.85rem;font-weight:600;color:var(--green-dark);
+  margin-bottom:0.3rem;letter-spacing:0.03em;
+  text-transform:uppercase;
+}
+.feature-card p{font-size:0.82rem;color:var(--text-muted);line-height:1.5}
+
+/* PRODUCTS */
+.products{background:var(--green-dark);color:var(--white)}
+.products .section-title{color:var(--white)}
+.products .section-lead{color:rgba(255,255,255,0.6)}
+.products-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;
+  margin-top:3.5rem;
+}
+.product-card{
+  border:1px solid rgba(154,182,63,0.2);
+  border-radius:4px;overflow:hidden;
+  transition:transform 0.3s,border-color 0.3s;
+}
+.product-card:hover{transform:translateY(-4px);border-color:var(--green-lime)}
+.product-card-img{height:220px;overflow:hidden}
+.product-card-img img{width:100%;height:100%;object-fit:cover;transition:transform 0.5s}
+.product-card:hover .product-card-img img{transform:scale(1.05)}
+.product-card-body{padding:1.5rem}
+.product-card h3{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.4rem;font-weight:600;
+  color:var(--white);margin-bottom:0.5rem;
+}
+.product-card p{font-size:0.85rem;color:rgba(255,255,255,0.6);line-height:1.6}
+.product-badge{
+  display:inline-block;font-size:0.7rem;letter-spacing:0.1em;
+  text-transform:uppercase;padding:0.25rem 0.7rem;
+  background:rgba(154,182,63,0.15);color:var(--green-lime);
+  border-radius:20px;margin-bottom:0.8rem;
+}
+
+/* INVESTMENT */
+.investment{background:var(--white);display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start}
+.invest-points{display:flex;flex-direction:column;gap:1.5rem;margin-top:2.5rem}
+.invest-point{display:flex;gap:1.2rem;align-items:flex-start}
+.invest-point-num{
+  font-family:'Cormorant Garamond',serif;
+  font-size:2rem;font-weight:700;color:var(--green-lime);
+  line-height:1;min-width:2rem;
+}
+.invest-point h4{font-size:0.9rem;font-weight:600;color:var(--green-dark);margin-bottom:0.3rem}
+.invest-point p{font-size:0.85rem;color:var(--text-muted);line-height:1.6}
+.invest-visual{
+  background:var(--green-dark);border-radius:4px;
+  padding:2.5rem;color:var(--white);
+}
+.invest-visual h3{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.5rem;margin-bottom:2rem;color:var(--green-lime);
+}
+.invest-metric{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:1rem 0;border-bottom:1px solid rgba(255,255,255,0.08);
+}
+.invest-metric:last-child{border-bottom:none}
+.invest-metric-label{font-size:0.82rem;color:rgba(255,255,255,0.55)}
+.invest-metric-val{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.4rem;font-weight:600;color:var(--white);
+}
+
+/* INFRASTRUCTURE */
+.infra{background:var(--sand)}
+.infra-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;
+  margin-top:3rem;
+}
+.infra-card{
+  background:var(--white);border-radius:4px;padding:1.5rem;
+  border-top:3px solid var(--green-lime);
+}
+.infra-card svg{margin-bottom:1rem}
+.infra-card h4{font-size:0.9rem;font-weight:600;color:var(--green-dark);margin-bottom:0.5rem}
+.infra-card p{font-size:0.82rem;color:var(--text-muted);line-height:1.55}
+
+/* OPERATIONS (GALLERY) */
+.gallery{background:var(--green-dark);padding:4rem}
+.gallery-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  grid-template-rows:240px 240px;
+  gap:0.5rem;margin-top:2.5rem;
+}
+.gallery-item{overflow:hidden;border-radius:4px}
+.gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform 0.6s}
+.gallery-item:hover img{transform:scale(1.06)}
+.gallery-item.wide{grid-column:span 2}
+
+/* ESG */
+.esg{background:var(--white);display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+.esg-pillars{display:flex;flex-direction:column;gap:1rem;margin-top:2rem}
+.esg-pill{
+  display:flex;align-items:flex-start;gap:1rem;
+  padding:1.2rem;border:1px solid var(--sand-dark);border-radius:4px;
+}
+.esg-pill-icon{
+  width:42px;height:42px;border-radius:50%;
+  background:var(--green-light);display:flex;align-items:center;justify-content:center;
+  flex-shrink:0;
+}
+.esg-pill-icon svg{width:20px;height:20px}
+.esg-pill h4{font-size:0.88rem;font-weight:600;color:var(--green-dark);margin-bottom:0.3rem}
+.esg-pill p{font-size:0.82rem;color:var(--text-muted);line-height:1.55}
+.esg-image{border-radius:4px;overflow:hidden;height:500px}
+.esg-image img{width:100%;height:100%;object-fit:cover}
+
+/* CONTACT */
+.contact{
+  background:var(--green-dark);
+  display:grid;grid-template-columns:1fr 1fr;gap:5rem;
+  align-items:start;
+}
+.contact .section-title{color:var(--white)}
+.contact .section-lead{color:rgba(255,255,255,0.6);max-width:420px}
+.contact-info{margin-top:2.5rem;display:flex;flex-direction:column;gap:1.2rem}
+.contact-item{display:flex;align-items:flex-start;gap:1rem}
+.contact-item-icon{
+  width:38px;height:38px;border:1px solid rgba(154,182,63,0.3);
+  border-radius:4px;display:flex;align-items:center;justify-content:center;
+  flex-shrink:0;
+}
+.contact-item-icon svg{width:18px;height:18px;stroke:var(--green-lime)}
+.contact-item h5{font-size:0.75rem;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-bottom:0.2rem}
+.contact-item p,.contact-item a{font-size:0.9rem;color:var(--white);text-decoration:none}
+.contact-form{
+  background:rgba(255,255,255,0.04);
+  border:1px solid rgba(154,182,63,0.15);
+  border-radius:4px;padding:2.5rem;
+}
+.contact-form h3{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.4rem;color:var(--white);margin-bottom:2rem;
+}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem}
+.form-group{display:flex;flex-direction:column;gap:0.4rem;margin-bottom:1rem}
+.form-group label{font-size:0.75rem;color:rgba(255,255,255,0.5);letter-spacing:0.06em;text-transform:uppercase}
+.form-group input,.form-group select,.form-group textarea{
+  background:rgba(255,255,255,0.06);
+  border:1px solid rgba(154,182,63,0.2);
+  border-radius:4px;padding:0.75rem 1rem;
+  color:var(--white);font-family:'DM Sans',sans-serif;font-size:0.9rem;
+  outline:none;transition:border-color 0.2s;
+}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--green-lime)}
+.form-group select option{background:var(--green-dark)}
+.form-group textarea{resize:vertical;min-height:100px}
+.btn-submit{
+  width:100%;background:var(--green-lime);
+  color:var(--green-dark);border:none;
+  padding:1rem 2rem;border-radius:4px;
+  font-family:'DM Sans',sans-serif;font-weight:600;font-size:0.9rem;
+  letter-spacing:0.04em;cursor:pointer;
+  transition:background 0.2s;
+  margin-top:0.5rem;
+}
+.btn-submit:hover{background:#b2d047}
+
+/* FOOTER */
+footer{
+  background:#1a2119;
+  padding:3rem 4rem 2rem;
+  display:flex;flex-direction:column;gap:2rem;
+}
+.footer-top{display:flex;justify-content:space-between;align-items:flex-start;gap:3rem}
+.footer-logo{display:flex;align-items:center;gap:0.8rem}
+.footer-logo img{height:40px;filter:brightness(0) invert(1) opacity(0.7)}
+.footer-tagline{font-size:0.8rem;color:rgba(255,255,255,0.35);margin-top:0.5rem}
+.footer-links{display:flex;gap:4rem}
+.footer-col h5{
+  font-size:0.72rem;letter-spacing:0.14em;text-transform:uppercase;
+  color:rgba(255,255,255,0.4);margin-bottom:1rem;
+}
+.footer-col a{
+  display:block;font-size:0.85rem;
+  color:rgba(255,255,255,0.6);text-decoration:none;
+  margin-bottom:0.6rem;transition:color 0.2s;
+}
+.footer-col a:hover{color:var(--green-lime)}
+.footer-bottom{
+  padding-top:1.5rem;border-top:1px solid rgba(255,255,255,0.07);
+  display:flex;justify-content:space-between;align-items:center;
+}
+.footer-bottom p{font-size:0.78rem;color:rgba(255,255,255,0.3)}
+.footer-certs{display:flex;gap:1rem;align-items:center}
+.cert-badge{
+  font-size:0.7rem;letter-spacing:0.08em;
+  border:1px solid rgba(154,182,63,0.25);color:rgba(255,255,255,0.45);
+  padding:0.25rem 0.7rem;border-radius:20px;text-transform:uppercase;
+}
+
+/* MULTILINGUAL hidden sections */
+.lang-section{display:none}
+.lang-section.active{display:block}
+
+/* ANIMATIONS */
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+.hero-content>*{animation:fadeUp 0.8s ease both}
+.hero-eyebrow{animation-delay:0.1s}
+.hero h1{animation-delay:0.25s}
+.hero-desc{animation-delay:0.4s}
+.hero-ctas{animation-delay:0.55s}
+.hero-stats{animation-delay:0.7s}
+
+/* SCROLL INDICATOR */
+.scroll-hint{
+  position:absolute;bottom:2.5rem;right:4rem;z-index:2;
+  display:flex;flex-direction:column;align-items:center;gap:0.5rem;
+  opacity:0.5;
+}
+.scroll-hint span{font-size:0.7rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--white)}
+.scroll-line{width:1px;height:48px;background:linear-gradient(to bottom,var(--green-lime),transparent)}
+
+@media(max-width:900px){
+  nav{padding:1rem 1.5rem}
+  section{padding:4rem 1.5rem}
+  .about,.investment,.esg,.contact{grid-template-columns:1fr}
+  .products-grid,.infra-grid{grid-template-columns:1fr 1fr}
+  .gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+  .gallery-item.wide{grid-column:span 1}
+  .hero{padding:6rem 1.5rem 3rem}
+  .hero-stats{gap:1.5rem;flex-wrap:wrap}
+  .footer-top{flex-direction:column}
+  .footer-links{flex-wrap:wrap;gap:2rem}
+  .nav-links{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3094 1688" style="height:38px;width:auto">
+      <defs>
+        <style>.fl2{fill:#fff}.fl5{fill:#fff;fill-rule:nonzero}.fl1{fill:#EBF5EA;fill-rule:nonzero}.fl0{fill:url(#n0)}.fl4{fill:url(#n1);fill-rule:nonzero}.fl3{fill:url(#n2);fill-rule:nonzero}</style>
+        <linearGradient id="n0" gradientUnits="userSpaceOnUse" x1="1084.03" y1="259.087" x2="2009.73" y2="1429.23"><stop offset="0" style="stop-color:#9AB63F"/><stop offset="1" style="stop-color:#9AB63F"/></linearGradient>
+        <linearGradient id="n1" gradientUnits="userSpaceOnUse" xlink:href="#n0" x1="1685.39" y1="966.921" x2="1685.39" y2="730.809"/>
+        <linearGradient id="n2" gradientUnits="userSpaceOnUse" xlink:href="#n0" x1="1545.42" y1="722.29" x2="1545.42" y2="486.179"/>
+      </defs>
+      <polygon class="fl0" points="0,0 3094,0 3094,1688 0,1688"/>
+      <path class="fl1" d="M1344 378l542 0 5 0 0 6 0 583c0,27 -11,52 -29,70 -18,18 -43,29 -70,29l-584 0 -5 0 0 -5 0 -541c0,-39 16,-75 41,-100l0 0 0 0c26,-26 61,-42 100,-42zm536 11l-536 0c-36,0 -69,15 -92,38l0 0c-24,24 -39,57 -39,93l0 536 579 0c24,0 46,-10 62,-26 16,-16 26,-39 26,-63l0 -578z"/>
+      <path class="fl2" d="M1224 1046l568 0c43,0 78,-36 78,-79l0 -568 -526 0c-66,0 -120,54 -120,121l0 526z"/>
+      <path class="fl3" d="M1766 777l8 0 0 5 -110 0 0 -5 7 0c6,0 11,-2 15,-7 4,-4 6,-9 5,-15l-23 -255 -106 237c-10,21 -15,38 -17,52l-5 0 -130 -282 -22 248c-1,6 1,11 5,15 4,5 9,7 14,7l8 0 0 5 -98 0 0 -5 8 0c10,0 18,-3 25,-9 7,-6 11,-14 12,-23l38 -325 5 0 142 305 138 -305 5 0 39 325c1,13 8,23 20,28 5,2 11,4 17,4z"/>
+      <path class="fl4" d="M1596 1005c-1,-4 -2,-13 -2,-27 0,-13 3,-28 8,-43l4 0c0,4 0,7 0,11 0,21 6,38 19,52 12,13 29,20 49,20 22,0 39,-6 53,-19 13,-13 20,-29 20,-49 0,-19 -6,-35 -20,-47l-97 -90c-18,-17 -27,-37 -27,-61 0,-24 8,-45 24,-62 16,-17 38,-26 65,-26 13,0 27,2 44,5l19 0 0 63 -4 0c0,-16 -6,-29 -17,-38 -11,-10 -25,-14 -42,-14 -17,0 -32,5 -43,17 -12,11 -18,26 -18,43 0,17 7,32 20,45l100 92c17,15 26,37 26,64 0,27 -9,49 -26,66 -17,18 -40,26 -69,26 -15,0 -31,-2 -48,-7 -16,-4 -29,-11 -38,-21z"/>
+      <path class="fl5" d="M758 1306l2 0 0 1 -38 0 0 -1 3 0c2,0 3,-1 5,-3 1,-1 2,-3 2,-5l-8 -89 -38 83c-3,7 -5,13 -6,18l-1 0 -46 -98 -7 86c0,2 0,4 2,5 1,2 3,3 4,3l3 0 0 1 -34 0 0 -1 3 0c3,0 6,-1 8,-3 3,-2 4,-5 5,-8l13 -114 2 0 49 107 48 -107 2 0 14 114c0,4 3,8 7,9 1,1 3,2 6,2z"/>
+    </svg>
+  </div>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#products">Products</a>
+    <a href="#investment">Investment</a>
+    <a href="#infrastructure">Infrastructure</a>
+    <a href="#esg">ESG</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <div class="lang-switcher">
+    <button class="lang-btn active" data-lang="en">EN</button>
+    <button class="lang-btn" data-lang="pt">PT</button>
+    <button class="lang-btn" data-lang="zh">中文</button>
+    <button class="lang-btn" data-lang="ar">عربي</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-img-mosaic" aria-hidden="true">
+    <div><img src="4913902032620555952.jpg" alt=""/></div>
+    <div><img src="4929442366758784025.jpg" alt=""/></div>
+    <div><img src="4931759677708635118.jpg" alt=""/></div>
+    <div><img src="4913902032620555953.jpg" alt=""/></div>
+    <div><img src="4929442366758784026.jpg" alt=""/></div>
+    <div><img src="4931759677708635116.jpg" alt=""/></div>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">Araquari, Santa Catarina — Brazil</div>
+    <h1>Extracting the <em>Finest</em><br/>Minerals of Brazil</h1>
+    <p class="hero-desc">16+ years of licensed extraction of silica sand and aggregates for civil construction. Our double-washing process removes 99% of organic material — delivering cleaner, stronger sand to builders across the region.</p>
+    <div class="hero-ctas">
+      <a href="#contact" class="btn-primary">Schedule a Meeting →</a>
+      <a href="#investment" class="btn-outline">Investment Overview</a>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div>
+      <div class="hero-stat-num">16+</div>
+      <div class="hero-stat-label">Years in operation</div>
+    </div>
+    <div>
+      <div class="hero-stat-num">CREA</div>
+      <div class="hero-stat-label">SC Certified</div>
+    </div>
+    <div>
+      <div class="hero-stat-num">3</div>
+      <div class="hero-stat-label">Active extraction sites</div>
+    </div>
+    <div>
+      <div class="hero-stat-num">SC</div>
+      <div class="hero-stat-label">Santa Catarina, Brazil</div>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-images">
+    <img class="img-tall" src="4931759677708635116.jpg" alt="MS Minérios extraction operation conveyor belt" style="grid-row:span 2"/>
+    <img src="4913902032620555952.jpg" alt="MS Minérios sand stockpile"/>
+    <img src="4929442366758784026.jpg" alt="MS Minérios river extraction site"/>
+  </div>
+  <div class="about-text">
+    <div class="section-tag">About the Company</div>
+    <h2 class="section-title">Built on <em>Solid Ground</em></h2>
+    <p class="section-lead">MS Minérios do Brasil has been supplying the civil construction sector in Santa Catarina since 2009. Our focus is simple: deliver the cleanest, most consistent sand and aggregate available — backed by a double-washing process that removes 99% of organic material.</p>
+    <div class="features">
+      <div class="feature-card">
+        <h4>Double-Washed Sand</h4>
+        <p>Proprietary double-washing process eliminates 99% of organic material — resulting in stronger mortar, concrete and masonry</p>
+      </div>
+      <div class="feature-card">
+        <h4>Civil Construction Focus</h4>
+        <p>Products engineered specifically for builders, contractors and construction companies across Santa Catarina and beyond</p>
+      </div>
+      <div class="feature-card">
+        <h4>CREA-SC Certified</h4>
+        <p>Registered with the Regional Council of Engineering of Santa Catarina since founding</p>
+      </div>
+      <div class="feature-card">
+        <h4>Founded 2009</h4>
+        <p>Over 16 years of continuous, licensed operations in Araquari, SC — with three active extraction sites</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products" id="products">
+  <div class="section-tag">Our Products</div>
+  <h2 class="section-title">Premium <em>Mineral Portfolio</em></h2>
+  <p class="section-lead">Our product line is built around one market: civil construction. Every material we extract is processed on-site to meet the demands of builders, concrete producers and infrastructure projects.</p>
+  <div class="products-grid">
+    <div class="product-card">
+      <div class="product-card-img">
+        <img src="4931759677708635119.jpg" alt="Double-washed silica sand stockpile MS Minérios"/>
+      </div>
+      <div class="product-card-body">
+        <span class="product-badge">Primary Product</span>
+        <h3>Double-Washed Sand</h3>
+        <p>Our flagship product. Washed twice to remove 99% of organic material — delivering cleaner, more reliable sand for mortar, concrete, plastering and masonry work. Consistent granulometry, batch after batch.</p>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-card-img">
+        <img src="4913902032620555953__1_.jpg" alt="Gravel and aggregate extraction"/>
+      </div>
+      <div class="product-card-body">
+        <span class="product-badge">Core Product</span>
+        <h3>Gravel & Aggregate</h3>
+        <p>Classified gravel and coarse aggregates from alluvial deposits. Used in civil construction, road base layers, concrete mixes and drainage systems throughout Santa Catarina.</p>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-card-img">
+        <img src="4931759677708635118.jpg" alt="Processing plant MS Minérios"/>
+      </div>
+      <div class="product-card-body">
+        <span class="product-badge">Secondary Activity</span>
+        <h3>Clay & Other Minerals</h3>
+        <p>Extraction of clay and non-metallic minerals as a secondary line. Also includes geological study services for new concession area assessments.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INVESTMENT -->
+<section class="investment" id="investment">
+  <div>
+    <div class="section-tag">Investment Case</div>
+    <h2 class="section-title">Why Invest in <em>MS Minérios</em></h2>
+    <p class="section-lead">Brazil's civil construction sector is one of the largest in Latin America. Santa Catarina is among its fastest-growing states — and our operations sit at the centre of that demand.</p>
+    <div class="invest-points">
+      <div class="invest-point">
+        <div class="invest-point-num">01</div>
+        <div>
+          <h4>Double-Washing Technology</h4>
+          <p>Our proprietary double-wash process removes 99% of organic material — a technical edge that directly impacts the structural quality of concrete and mortar for our clients.</p>
+        </div>
+      </div>
+      <div class="invest-point">
+        <div class="invest-point-num">02</div>
+        <div>
+          <h4>Civil Construction Market</h4>
+          <p>100% focused on builders and contractors — the most stable, volume-driven segment of Brazil's mineral market, immune to commodity export volatility.</p>
+        </div>
+      </div>
+      <div class="invest-point">
+        <div class="invest-point-num">03</div>
+        <div>
+          <h4>Licensed & Compliant</h4>
+          <p>All sites are ANM-registered and environmentally licensed — removing regulatory risk and enabling transparent due diligence for investors.</p>
+        </div>
+      </div>
+      <div class="invest-point">
+        <div class="invest-point-num">04</div>
+        <div>
+          <h4>Scalable Infrastructure</h4>
+          <p>Existing conveyor systems, classifiers and washing lines allow rapid capacity increase without heavy capital expenditure.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div>
+    <div class="invest-visual">
+      <h3>Key Figures</h3>
+      <div class="invest-metric">
+        <span class="invest-metric-label">Years in Operation</span>
+        <span class="invest-metric-val">16+</span>
+      </div>
+      <div class="invest-metric">
+        <span class="invest-metric-label">Legal Status</span>
+        <span class="invest-metric-val">Active (Receita Federal)</span>
+      </div>
+      <div class="invest-metric">
+        <span class="invest-metric-label">Engineering Certification</span>
+        <span class="invest-metric-val">CREA-SC</span>
+      </div>
+      <div class="invest-metric">
+        <span class="invest-metric-label">Active CNPJ Registrations</span>
+        <span class="invest-metric-val">3 Sites</span>
+      </div>
+      <div class="invest-metric">
+        <span class="invest-metric-label">Key Differentiator</span>
+        <span class="invest-metric-val">Double-Washed Sand</span>
+      </div>
+      <div class="invest-metric">
+        <span class="invest-metric-label">Organic Material Removed</span>
+        <span class="invest-metric-val">99%</span>
+      </div>
+    </div>
+    <div style="margin-top:1rem;padding:1.2rem;background:var(--green-light);border-radius:4px;border-left:3px solid var(--green-lime)">
+      <p class="invest-note" style="font-size:0.82rem;color:var(--text-mid);line-height:1.6">
+        <strong style="color:var(--green-dark)">For Investors:</strong> Full documentation including geological reports, environmental licenses, ANM registrations and financial statements available upon request. Site visits welcome.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- INFRASTRUCTURE -->
+<section id="infrastructure" style="background:var(--sand);padding:6rem 4rem">
+  <div class="section-tag">Infrastructure</div>
+  <h2 class="section-title">World-Class <em>Operations</em></h2>
+  <p class="section-lead">Purpose-built extraction and beneficiation infrastructure enables consistent, high-volume output year-round.</p>
+  <div class="infra-grid">
+    <div class="infra-card">
+      <svg width="28" height="28" fill="none" stroke="#9AB63F" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/><circle cx="12" cy="10" r="3"/></svg>
+      <h4>Double-Washing System</h4>
+      <p>Two-stage washing plant removes 99% of organic material — the core competitive advantage of our sand product for civil construction.</p>
+    </div>
+    <div class="infra-card">
+      <svg width="28" height="28" fill="none" stroke="#9AB63F" stroke-width="1.8" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-4 0v2"/><line x1="12" y1="12" x2="12" y2="16"/></svg>
+      <h4>Conveyor Systems</h4>
+      <p>Multi-stage conveyor belts for continuous material flow from extraction face to stockpile and dispatch areas.</p>
+    </div>
+    <div class="infra-card">
+      <svg width="28" height="28" fill="none" stroke="#9AB63F" stroke-width="1.8" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <h4>Storage & Dispatch</h4>
+      <p>Large-capacity covered warehouse and open stockpile areas allowing buffer stock and reliable, on-time delivery to construction sites.</p>
+    </div>
+    <div class="infra-card">
+      <svg width="28" height="28" fill="none" stroke="#9AB63F" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+      <h4>Processing Plant</h4>
+      <p>On-site beneficiation with vibrating classifiers and material grading lines for consistent granulometry across all product types.</p>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="section-tag" style="color:var(--green-lime)">Operations Gallery</div>
+  <h2 class="section-title" style="color:var(--white)">See Our <em>Operations</em></h2>
+  <div class="gallery-grid">
+    <div class="gallery-item wide"><img src="4929442366758784025.jpg" alt="Aerial view of extraction site with lake — MS Minérios Santa Catarina"/></div>
+    <div class="gallery-item"><img src="4913902032620555954.jpg" alt="Conveyor belt loading sand pile"/></div>
+    <div class="gallery-item"><img src="4913902032620555955.jpg" alt="Wheel loader operating on sand stockpile"/></div>
+    <div class="gallery-item"><img src="4931759677708635116.jpg" alt="Full processing plant structure MS Minérios"/></div>
+    <div class="gallery-item"><img src="4931759677708635118.jpg" alt="MS Minérios mineral processing equipment"/></div>
+    <div class="gallery-item wide"><img src="4913902032620555952.jpg" alt="Large sand stockpile with equipment — MS Minérios do Brasil"/></div>
+  </div>
+</section>
+
+<!-- ESG -->
+<section class="esg" id="esg">
+  <div>
+    <div class="section-tag">ESG Commitment</div>
+    <h2 class="section-title">Responsible <em>Mining</em></h2>
+    <p class="section-lead">Environmental stewardship, community development and governance transparency are embedded in every phase of our operations.</p>
+    <div class="esg-pillars">
+      <div class="esg-pill">
+        <div class="esg-pill-icon">
+          <svg fill="none" stroke="#353F34" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <div>
+          <h4>Environmental Licensing</h4>
+          <p>All sites hold valid environmental licenses from IMA-SC (formerly FATMA). Reclamation plans in place for all extraction areas.</p>
+        </div>
+      </div>
+      <div class="esg-pill">
+        <div class="esg-pill-icon">
+          <svg fill="none" stroke="#353F34" stroke-width="1.8" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <div>
+          <h4>Community & Local Jobs</h4>
+          <p>Local workforce prioritization, partnerships with Araquari municipality and regional supply chain development.</p>
+        </div>
+      </div>
+      <div class="esg-pill">
+        <div class="esg-pill-icon">
+          <svg fill="none" stroke="#353F34" stroke-width="1.8" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6M9 12h6M9 15h4"/></svg>
+        </div>
+        <div>
+          <h4>Regulatory Transparency</h4>
+          <p>Full compliance with ANM (National Mining Agency) reporting. Open books policy for qualified investors.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="esg-image">
+    <img src="4929442366758784026.jpg" alt="Natural lake formed from responsible extraction site — MS Minérios Santa Catarina"/>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div>
+    <div class="section-tag" style="color:var(--green-lime)">Get in Touch</div>
+    <h2 class="section-title">Start an <em>Investment</em> Conversation</h2>
+    <p class="section-lead">Whether you're an international fund, a construction group or a strategic partner — we're ready to open our operations for your due diligence.</p>
+    <div class="contact-info">
+      <div class="contact-item">
+        <div class="contact-item-icon">
+          <svg fill="none" stroke="#9AB63F" stroke-width="1.8" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <div>
+          <h5>Address</h5>
+          <p>Rua Júlio Alves, 20 – Itapocu<br/>Araquari – SC, 89245-000, Brazil</p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-item-icon">
+          <svg fill="none" stroke="#9AB63F" stroke-width="1.8" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 11.62 19a19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 3.12 4.18 2 2 0 0 1 5.09 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L9.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </div>
+        <div>
+          <h5>Phone / WhatsApp</h5>
+          <p>+55 (47) 3452-0463</p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-item-icon">
+          <svg fill="none" stroke="#9AB63F" stroke-width="1.8" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </div>
+        <div>
+          <h5>Email</h5>
+          <a href="mailto:sabino@geosistema.com.br">sabino@geosistema.com.br</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="contact-form">
+    <h3>Request Investor Information</h3>
+    <div class="form-row">
+      <div class="form-group">
+        <label>First Name</label>
+        <input type="text" placeholder="John"/>
+      </div>
+      <div class="form-group">
+        <label>Last Name</label>
+        <input type="text" placeholder="Smith"/>
+      </div>
+    </div>
+    <div class="form-group">
+      <label>Company / Fund</label>
+      <input type="text" placeholder="Your company name"/>
+    </div>
+    <div class="form-group">
+      <label>Email Address</label>
+      <input type="email" placeholder="john@company.com"/>
+    </div>
+    <div class="form-group">
+      <label>Country of Origin</label>
+      <select>
+        <option value="">Select country…</option>
+        <option>China</option>
+        <option>United Arab Emirates</option>
+        <option>Saudi Arabia</option>
+        <option>United States</option>
+        <option>United Kingdom</option>
+        <option>Germany</option>
+        <option>Japan</option>
+        <option>South Korea</option>
+        <option>Other</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label>Interest</label>
+      <select>
+        <option>Investment / Partnership</option>
+        <option>Product Purchase / Supply Agreement</option>
+        <option>Site Visit Request</option>
+        <option>Download Company Overview</option>
+        <option>Other</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label>Message</label>
+      <textarea placeholder="Briefly describe your interest or question…"></textarea>
+    </div>
+    <button class="btn-submit">Send Message →</button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <div class="footer-logo">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3094 1688" style="height:36px;width:auto;opacity:0.7">
+          <defs>
+            <style>.ffl2{fill:#fff}.ffl5{fill:#fff;fill-rule:nonzero}.ffl1{fill:#EBF5EA;fill-rule:nonzero}.ffl0{fill:#9AB63F}.ffl4{fill:#9AB63F;fill-rule:nonzero}.ffl3{fill:#9AB63F;fill-rule:nonzero}</style>
+          </defs>
+          <polygon class="ffl0" points="0,0 3094,0 3094,1688 0,1688"/>
+          <path class="ffl1" d="M1344 378l542 0 5 0 0 6 0 583c0,27 -11,52 -29,70 -18,18 -43,29 -70,29l-584 0 -5 0 0 -5 0 -541c0,-39 16,-75 41,-100c26,-26 61,-42 100,-42zm536 11l-536 0c-36,0 -69,15 -92,38c-24,24 -39,57 -39,93l0 536 579 0c24,0 46,-10 62,-26 16,-16 26,-39 26,-63l0 -578z"/>
+          <path class="ffl2" d="M1224 1046l568 0c43,0 78,-36 78,-79l0 -568 -526 0c-66,0 -120,54 -120,121l0 526z"/>
+        </svg>
+      </div>
+      <p class="footer-tagline">Araquari, Santa Catarina — Brazil<br/>Founded 2009 · CREA-SC Certified</p>
+    </div>
+    <div class="footer-links">
+      <div class="footer-col">
+        <h5>Company</h5>
+        <a href="#about">About Us</a>
+        <a href="#products">Products</a>
+        <a href="#gallery">Gallery</a>
+      </div>
+      <div class="footer-col">
+        <h5>Investors</h5>
+        <a href="#investment">Investment Case</a>
+        <a href="#infrastructure">Infrastructure</a>
+        <a href="#esg">ESG</a>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <a href="#contact">Get in Touch</a>
+        <a href="mailto:sabino@geosistema.com.br">Email Us</a>
+        <a href="tel:+554734520463">+55 47 3452-0463</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 MS Minérios do Brasil Ltda · CNPJ 08.309.343/0001 · All rights reserved</p>
+    <div class="footer-certs">
+      <span class="cert-badge">CREA-SC</span>
+      <span class="cert-badge">ANM Licensed</span>
+      <span class="cert-badge">IMA-SC</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+const T = {
+  en: {
+    nav: ['About','Products','Investment','Infrastructure','ESG','Contact'],
+    heroEyebrow: 'Araquari, Santa Catarina — Brazil',
+    heroH1: 'Extracting the <em>Finest</em><br/>Minerals of Brazil',
+    heroDesc: '16+ years of licensed extraction of silica sand and aggregates for civil construction. Our double-washing process removes 99% of organic material — delivering cleaner, stronger sand to builders across the region.',
+    heroCta1: 'Schedule a Meeting →',
+    heroCta2: 'Investment Overview',
+    heroStats: ['Years in operation','CREA-SC Certified','Active extraction sites','Santa Catarina, Brazil'],
+    heroScroll: 'Scroll',
+    aboutTag: 'About the Company',
+    aboutH2: 'Built on <em>Solid Ground</em>',
+    aboutLead: 'MS Minérios do Brasil has been supplying the civil construction sector in Santa Catarina since 2009. Our focus is simple: deliver the cleanest, most consistent sand and aggregate available — backed by a double-washing process that removes 99% of organic material.',
+    featureTitles: ['Double-Washed Sand','Civil Construction Focus','CREA-SC Certified','Founded 2009'],
+    featureTexts: [
+      'Proprietary double-washing process eliminates 99% of organic material — resulting in stronger mortar, concrete and masonry',
+      'Products engineered specifically for builders, contractors and construction companies across Santa Catarina and beyond',
+      'Registered with the Regional Council of Engineering of Santa Catarina since founding',
+      'Over 16 years of continuous, licensed operations in Araquari, SC — with three active extraction sites'
+    ],
+    productsTag: 'Our Products',
+    productsH2: 'Premium <em>Mineral Portfolio</em>',
+    productsLead: 'Our product line is built around one market: civil construction. Every material we extract is processed on-site to meet the demands of builders, concrete producers and infrastructure projects.',
+    productTitles: ['Double-Washed Sand','Gravel & Aggregate','Clay & Other Minerals'],
+    productBadges: ['Primary Product','Core Product','Secondary Activity'],
+    productTexts: [
+      'Our flagship product. Washed twice to remove 99% of organic material — delivering cleaner, more reliable sand for mortar, concrete, plastering and masonry work. Consistent granulometry, batch after batch.',
+      'Classified gravel and coarse aggregates from alluvial deposits. Used in civil construction, road base layers, concrete mixes and drainage systems throughout Santa Catarina.',
+      'Extraction of clay and non-metallic minerals as a secondary line. Also includes geological study services for new concession area assessments.'
+    ],
+    investTag: 'Investment Case',
+    investH2: 'Why Invest in <em>MS Minérios</em>',
+    investLead: "Brazil's civil construction sector is one of the largest in Latin America. Santa Catarina is among its fastest-growing states — and our operations sit at the centre of that demand.",
+    investPointTitles: ['Double-Washing Technology','Civil Construction Market','Licensed & Compliant','Scalable Infrastructure'],
+    investPointTexts: [
+      'Our proprietary double-wash process removes 99% of organic material — a technical edge that directly impacts the structural quality of concrete and mortar for our clients.',
+      '100% focused on builders and contractors — the most stable, volume-driven segment of Brazil\'s mineral market, immune to commodity export volatility.',
+      'All sites are ANM-registered and environmentally licensed — removing regulatory risk and enabling transparent due diligence for investors.',
+      'Existing conveyor systems, classifiers and washing lines allow rapid capacity increase without heavy capital expenditure.'
+    ],
+    figuresTitle: 'Key Figures',
+    figureLabels: ['Years in Operation','Legal Status','Engineering Certification','Active CNPJ Registrations','Key Differentiator','Organic Material Removed'],
+    figureVals: ['16+','Active (Receita Federal)','CREA-SC','3 Sites','Double-Washed Sand','99%'],
+    investNote: '<strong style="color:var(--green-dark)">For Investors:</strong> Full documentation including geological reports, environmental licenses, ANM registrations and financial statements available upon request. Site visits welcome.',
+    infraTag: 'Infrastructure',
+    infraH2: 'World-Class <em>Operations</em>',
+    infraLead: 'Purpose-built extraction and beneficiation infrastructure enables consistent, high-volume output year-round.',
+    infraTitles: ['Double-Washing System','Conveyor Systems','Storage & Dispatch','Processing Plant'],
+    infraTexts: [
+      'Two-stage washing plant removes 99% of organic material — the core competitive advantage of our sand product for civil construction.',
+      'Multi-stage conveyor belts for continuous material flow from extraction face to stockpile and dispatch areas.',
+      'Large-capacity covered warehouse and open stockpile areas allowing buffer stock and reliable, on-time delivery to construction sites.',
+      'On-site beneficiation with vibrating classifiers and material grading lines for consistent granulometry across all product types.'
+    ],
+    galleryTag: 'Operations Gallery',
+    galleryH2: 'See Our <em>Operations</em>',
+    esgTag: 'ESG Commitment',
+    esgH2: 'Responsible <em>Mining</em>',
+    esgLead: 'Environmental stewardship, community development and governance transparency are embedded in every phase of our operations.',
+    esgTitles: ['Environmental Licensing','Community & Local Jobs','Regulatory Transparency'],
+    esgTexts: [
+      'All sites hold valid environmental licenses from IMA-SC (formerly FATMA). Reclamation plans in place for all extraction areas.',
+      'Local workforce prioritization, partnerships with Araquari municipality and regional supply chain development.',
+      'Full compliance with ANM (National Mining Agency) reporting. Open books policy for qualified investors.'
+    ],
+    contactTag: 'Get in Touch',
+    contactH2: 'Start an <em>Investment</em> Conversation',
+    contactLead: "Whether you're an international fund, a construction group or a strategic partner — we're ready to open our operations for your due diligence.",
+    contactInfoTitles: ['Address','Phone / WhatsApp','Email'],
+    formTitle: 'Request Investor Information',
+    formLabels: ['First Name','Last Name','Company / Fund','Email Address','Country of Origin','Interest','Message'],
+    formPlaceholders: ['John','Smith','Your company name','john@company.com','','','Briefly describe your interest or question…'],
+    formOptions: ['Investment / Partnership','Product Purchase / Supply Agreement','Site Visit Request','Download Company Overview','Other'],
+    submitBtn: 'Send Message →',
+    submitDone: 'Message Sent ✓',
+    footerLinks: [['About Us','Products','Gallery'],['Investment Case','Infrastructure','ESG'],['Get in Touch','Email Us','+55 47 3452-0463']],
+    footerCols: ['Company','Investors','Contact'],
+    footerCopy: '© 2025 MS Minérios do Brasil Ltda · CNPJ 08.309.343/0001 · All rights reserved',
+    selectCountry: 'Select country…'
+  },
+  pt: {
+    nav: ['Sobre','Produtos','Investimento','Infraestrutura','ESG','Contato'],
+    heroEyebrow: 'Araquari, Santa Catarina — Brasil',
+    heroH1: 'Extraindo os <em>Melhores</em><br/>Minérios do Brasil',
+    heroDesc: 'Mais de 16 anos de extração licenciada de areia de sílica e agregados para a construção civil. Nosso processo de lavagem dupla remove 99% do material orgânico — entregando areia mais limpa e resistente para construtores de toda a região.',
+    heroCta1: 'Agendar uma Reunião →',
+    heroCta2: 'Visão Geral do Investimento',
+    heroStats: ['Anos em operação','Certificado CREA-SC','Frentes de extração ativas','Santa Catarina, Brasil'],
+    heroScroll: 'Rolar',
+    aboutTag: 'Sobre a Empresa',
+    aboutH2: 'Construído em <em>Base Sólida</em>',
+    aboutLead: 'A MS Minérios do Brasil abastece o setor de construção civil de Santa Catarina desde 2009. Nosso foco é simples: entregar a areia e o agregado mais limpos e consistentes do mercado — com respaldo do nosso processo de lavagem dupla que elimina 99% do material orgânico.',
+    featureTitles: ['Areia com Lavagem Dupla','Foco em Construção Civil','Certificação CREA-SC','Fundada em 2009'],
+    featureTexts: [
+      'Processo proprietário de lavagem dupla elimina 99% do material orgânico — resultando em argamassas, concretos e alvenarias mais resistentes',
+      'Produtos desenvolvidos especificamente para construtoras, empreiteiras e empresas de construção em Santa Catarina e além',
+      'Registrada no Conselho Regional de Engenharia de Santa Catarina desde a fundação',
+      'Mais de 16 anos de operações contínuas e licenciadas em Araquari, SC — com três frentes de extração ativas'
+    ],
+    productsTag: 'Nossos Produtos',
+    productsH2: 'Portfólio de <em>Minérios Premium</em>',
+    productsLead: 'Nossa linha de produtos é construída em torno de um mercado: a construção civil. Todo material extraído é processado no local para atender às exigências de construtoras, produtores de concreto e obras de infraestrutura.',
+    productTitles: ['Areia com Lavagem Dupla','Cascalho e Agregados','Argila e Outros Minérios'],
+    productBadges: ['Produto Principal','Produto Central','Atividade Secundária'],
+    productTexts: [
+      'Nosso produto carro-chefe. Lavado duas vezes para remover 99% do material orgânico — entregando areia mais limpa e confiável para argamassa, concreto, reboco e alvenaria. Granulometria consistente em todos os lotes.',
+      'Cascalho classificado e agregados grossos de depósitos aluviais. Usados em construção civil, bases de estradas, misturas de concreto e sistemas de drenagem em todo Santa Catarina.',
+      'Extração de argila e minerais não metálicos como linha secundária. Inclui também serviços de estudos geológicos para avaliação de novas áreas de concessão.'
+    ],
+    investTag: 'Caso de Investimento',
+    investH2: 'Por que Investir na <em>MS Minérios</em>',
+    investLead: 'O setor de construção civil do Brasil é um dos maiores da América Latina. Santa Catarina está entre os estados de crescimento mais rápido — e nossas operações estão no centro dessa demanda.',
+    investPointTitles: ['Tecnologia de Lavagem Dupla','Mercado de Construção Civil','Licenciado e Regularizado','Infraestrutura Escalável'],
+    investPointTexts: [
+      'Nosso processo proprietário de lavagem dupla remove 99% do material orgânico — uma vantagem técnica que impacta diretamente a qualidade estrutural do concreto e da argamassa.',
+      '100% focado em construtores e empreiteiros — o segmento mais estável e orientado a volume do mercado mineral brasileiro.',
+      'Todas as frentes possuem registro ANM e licença ambiental válida — eliminando riscos regulatórios para os investidores.',
+      'Sistemas de esteiras, classificadores e linhas de lavagem existentes permitem rápido aumento de capacidade sem grandes investimentos.'
+    ],
+    figuresTitle: 'Números-Chave',
+    figureLabels: ['Anos em Operação','Situação Legal','Certificação de Engenharia','CNPJs Ativos','Diferencial Principal','Material Orgânico Removido'],
+    figureVals: ['16+','Ativa (Receita Federal)','CREA-SC','3 Frentes','Areia com Lavagem Dupla','99%'],
+    investNote: '<strong style="color:var(--green-dark)">Para Investidores:</strong> Documentação completa disponível mediante solicitação, incluindo laudos geológicos, licenças ambientais e registros ANM. Visitas ao local são bem-vindas.',
+    infraTag: 'Infraestrutura',
+    infraH2: 'Operações de <em>Alto Padrão</em>',
+    infraLead: 'Infraestrutura de extração e beneficiamento construída para garantir produção consistente e de alto volume durante todo o ano.',
+    infraTitles: ['Sistema de Lavagem Dupla','Sistema de Esteiras','Armazenagem e Expedição','Planta de Beneficiamento'],
+    infraTexts: [
+      'Planta de lavagem em dois estágios que remove 99% do material orgânico — a principal vantagem competitiva da nossa areia para construção civil.',
+      'Esteiras transportadoras em múltiplos estágios para fluxo contínuo de material desde a frente de extração até o estoque e expedição.',
+      'Armazém coberto de grande capacidade e áreas de estoque a céu aberto, garantindo estoque regulador e entregas pontuais às obras.',
+      'Beneficiamento no local com classificadores vibratórios e linhas de granulometria para consistência em todos os tipos de produtos.'
+    ],
+    galleryTag: 'Galeria de Operações',
+    galleryH2: 'Conheça Nossas <em>Operações</em>',
+    esgTag: 'Compromisso ESG',
+    esgH2: 'Mineração <em>Responsável</em>',
+    esgLead: 'Responsabilidade ambiental, desenvolvimento comunitário e transparência na governança estão presentes em todas as etapas das nossas operações.',
+    esgTitles: ['Licenciamento Ambiental','Comunidade e Empregos Locais','Transparência Regulatória'],
+    esgTexts: [
+      'Todas as frentes possuem licenças ambientais válidas emitidas pelo IMA-SC (antiga FATMA). Planos de recuperação em vigor para todas as áreas de extração.',
+      'Priorização de mão de obra local, parcerias com o município de Araquari e desenvolvimento da cadeia de fornecimento regional.',
+      'Total conformidade com as obrigações do ANM (Agência Nacional de Mineração). Política de transparência para investidores qualificados.'
+    ],
+    contactTag: 'Entre em Contato',
+    contactH2: 'Inicie uma <em>Conversa</em> de Investimento',
+    contactLead: 'Seja você um fundo internacional, uma construtora ou um parceiro estratégico — estamos prontos para abrir nossas operações para a sua due diligence.',
+    contactInfoTitles: ['Endereço','Telefone / WhatsApp','E-mail'],
+    formTitle: 'Solicitar Informações para Investidores',
+    formLabels: ['Nome','Sobrenome','Empresa / Fundo','E-mail','País de Origem','Interesse','Mensagem'],
+    formPlaceholders: ['João','Silva','Nome da empresa','joao@empresa.com.br','','','Descreva brevemente seu interesse ou dúvida…'],
+    formOptions: ['Investimento / Parceria','Compra de Produto / Contrato de Fornecimento','Solicitação de Visita ao Local','Download do Resumo da Empresa','Outro'],
+    submitBtn: 'Enviar Mensagem →',
+    submitDone: 'Mensagem Enviada ✓',
+    footerCols: ['Empresa','Investidores','Contato'],
+    footerLinks: [['Sobre Nós','Produtos','Galeria'],['Caso de Investimento','Infraestrutura','ESG'],['Entre em Contato','E-mail','Telefone']],
+    footerCopy: '© 2025 MS Minérios do Brasil Ltda · CNPJ 08.309.343/0001 · Todos os direitos reservados',
+    selectCountry: 'Selecione o país…'
+  },
+  zh: {
+    nav: ['关于我们','产品','投资','基础设施','ESG','联系我们'],
+    heroEyebrow: '巴西圣卡塔琳娜州 — 阿拉夸里市',
+    heroH1: '开采巴西<em>最优质</em><br/>矿产资源',
+    heroDesc: '超过16年的持牌采矿经验，专注于建筑用硅砂与骨料。我们的双重水洗工艺可去除99%的有机物——为建筑商提供更洁净、更坚固的砂石材料。',
+    heroCta1: '预约会面 →',
+    heroCta2: '投资概览',
+    heroStats: ['年运营历史','CREA-SC认证','活跃采矿点','巴西圣卡塔琳娜州'],
+    heroScroll: '向下滚动',
+    aboutTag: '公司简介',
+    aboutH2: '建立在<em>坚实基础</em>之上',
+    aboutLead: 'MS Minérios do Brasil自2009年起为圣卡塔琳娜州建筑行业供货。我们的目标明确：通过双重水洗工艺去除99%有机物，提供市场上最洁净、最稳定的砂石产品。',
+    featureTitles: ['双重水洗砂','专注建筑市场','CREA-SC认证','成立于2009年'],
+    featureTexts: [
+      '专有双重水洗工艺去除99%有机物——显著提升砂浆、混凝土及砌体工程的结构强度',
+      '产品专为圣卡塔琳娜州及周边地区的建筑商、承包商和建筑企业量身打造',
+      '自成立起即在圣卡塔琳娜州工程委员会（CREA-SC）注册登记',
+      '在阿拉夸里市持续合法运营逾16年，拥有三个活跃采矿点'
+    ],
+    productsTag: '我们的产品',
+    productsH2: '优质<em>矿产组合</em>',
+    productsLead: '我们的产品线专注于单一市场：建筑业。所有开采材料均在现场加工处理，以满足建筑商、混凝土生产商和基础设施项目的需求。',
+    productTitles: ['双重水洗砂','砾石与骨料','黏土及其他矿产'],
+    productBadges: ['主打产品','核心产品','辅助业务'],
+    productTexts: [
+      '我们的旗舰产品。经两次水洗去除99%有机物——为砂浆、混凝土、抹灰及砌体工程提供更洁净可靠的砂石，批次间粒度分布稳定一致。',
+      '来自冲积矿床的分级砾石和粗骨料，广泛用于圣卡塔琳娜州的民用建筑、道路基层、混凝土配比及排水系统。',
+      '黏土及非金属矿物开采作为辅助业务，同时提供新采矿特许区域的地质勘查服务。'
+    ],
+    investTag: '投资亮点',
+    investH2: '为何投资<em>MS Minérios</em>',
+    investLead: '巴西建筑业是拉丁美洲规模最大的市场之一，圣卡塔琳娜州位居增速最快的州之列——而我们的运营正处于这一需求的核心地带。',
+    investPointTitles: ['双重水洗技术','建筑市场定位','持牌合规运营','可扩展基础设施'],
+    investPointTexts: [
+      '专有双重水洗工艺去除99%有机物——这一技术优势直接提升了客户混凝土和砂浆的结构质量。',
+      '100%聚焦建筑商与承包商——巴西矿产市场中最稳定、需求量最大的细分领域，不受大宗商品出口波动影响。',
+      '所有矿点均已在ANM登记注册并持有有效环保许可证——有效降低监管风险，便于投资者开展透明尽职调查。',
+      '现有传送带系统、分级机及洗矿生产线可快速提升产能，无需大规模资本支出。'
+    ],
+    figuresTitle: '核心数据',
+    figureLabels: ['运营年限','法律状态','工程认证','活跃CNPJ注册数','核心竞争优势','有机物去除率'],
+    figureVals: ['16年以上','运营中（巴西税务局注册）','CREA-SC','3个矿点','双重水洗砂','99%'],
+    investNote: '<strong style="color:var(--green-dark)">致投资者：</strong>地质报告、环保许可证、ANM注册文件及财务报表等完整资料可应要求提供。欢迎实地参观。',
+    infraTag: '基础设施',
+    infraH2: '世界级<em>运营体系</em>',
+    infraLead: '专业化的采矿与选矿基础设施确保全年稳定、高产量的生产输出。',
+    infraTitles: ['双重水洗系统','传送带系统','仓储与调度','选矿加工厂'],
+    infraTexts: [
+      '两级洗矿装置去除99%有机物——这是我们建筑用砂产品的核心竞争优势。',
+      '多级传送带系统确保从采矿面到料堆和发货区的连续物料流转。',
+      '大容量有盖仓库及露天料堆区，提供充足备货，确保按时准确交付至工地。',
+      '现场配备振动分级机和粒度分析生产线，保证所有产品类型的粒度均匀性。'
+    ],
+    galleryTag: '运营实景',
+    galleryH2: '了解我们的<em>运营现场</em>',
+    esgTag: 'ESG承诺',
+    esgH2: '负责任的<em>采矿实践</em>',
+    esgLead: '环境管理、社区发展和治理透明度贯穿我们运营的每一个环节。',
+    esgTitles: ['环境许可','社区与本地就业','监管透明度'],
+    esgTexts: [
+      '所有矿点均持有IMA-SC（原FATMA）颁发的有效环保许可证，并制定了所有采矿区域的生态修复计划。',
+      '优先招募本地劳动力，与阿拉夸里市政府建立合作关系，推动区域供应链发展。',
+      '全面符合ANM（国家矿业局）报告要求，对合格投资者实行开放账目政策。'
+    ],
+    contactTag: '联系我们',
+    contactH2: '开启<em>投资</em>对话',
+    contactLead: '无论您是国际基金、建筑集团还是战略合作伙伴——我们随时欢迎您对我们运营进行尽职调查。',
+    contactInfoTitles: ['地址','电话 / WhatsApp','电子邮件'],
+    formTitle: '申请投资者资料',
+    formLabels: ['名','姓','公司 / 基金','电子邮件','所在国家','意向类型','留言'],
+    formPlaceholders: ['名','姓','公司名称','邮箱地址','','','请简要描述您的投资意向或问题…'],
+    formOptions: ['投资 / 合作','产品采购 / 供应协议','申请实地参观','下载公司简介','其他'],
+    submitBtn: '发送消息 →',
+    submitDone: '消息已发送 ✓',
+    footerCols: ['公司','投资者','联系方式'],
+    footerLinks: [['关于我们','产品','图库'],['投资亮点','基础设施','ESG'],['联系我们','发送邮件','电话']],
+    footerCopy: '© 2025 MS Minérios do Brasil Ltda · CNPJ 08.309.343/0001 · 版权所有',
+    selectCountry: '请选择国家…'
+  },
+  ar: {
+    nav: ['من نحن','المنتجات','الاستثمار','البنية التحتية','ESG','تواصل معنا'],
+    heroEyebrow: 'أراكواري، سانتا كاتارينا — البرازيل',
+    heroH1: 'نستخرج <em>أجود</em><br/>معادن البرازيل',
+    heroDesc: 'أكثر من 16 عامًا من الاستخراج المرخّص لرمال السيليكا والركام لقطاع البناء والتشييد. تقنية الغسيل المزدوج لدينا تزيل 99% من المواد العضوية — لتوفير رمال أنظف وأقوى للمقاولين في المنطقة.',
+    heroCta1: 'جدوِّل اجتماعًا →',
+    heroCta2: 'نظرة عامة على الاستثمار',
+    heroStats: ['سنوات تشغيل','معتمد CREA-SC','مواقع استخراج نشطة','سانتا كاتارينا، البرازيل'],
+    heroScroll: 'تمرير',
+    aboutTag: 'عن الشركة',
+    aboutH2: 'بُنيت على <em>أساس متين</em>',
+    aboutLead: 'تُمدّ MS Minérios do Brasil قطاع البناء والتشييد في سانتا كاتارينا بالمواد اللازمة منذ عام 2009. هدفنا بسيط: توفير أنظف الرمال والركام وأكثرها اتساقًا في السوق، مدعومًا بعملية غسيل مزدوج تزيل 99% من المواد العضوية.',
+    featureTitles: ['رمال مغسولة مزدوجًا','تركيز على قطاع البناء','شهادة CREA-SC','تأسست عام 2009'],
+    featureTexts: [
+      'عملية الغسيل المزدوج الخاصة تزيل 99% من المواد العضوية — مما يُنتج ملاط وخرسانة وبناء أكثر متانة',
+      'منتجات مصمَّمة خصيصًا للمقاولين وشركات البناء في سانتا كاتارينا وخارجها',
+      'مسجَّلة في مجلس الهندسة الإقليمي في سانتا كاتارينا منذ التأسيس',
+      'أكثر من 16 عامًا من التشغيل المتواصل والمرخّص في أراكواري — مع ثلاثة مواقع استخراج نشطة'
+    ],
+    productsTag: 'منتجاتنا',
+    productsH2: 'محفظة <em>معادن متميزة</em>',
+    productsLead: 'تتمحور خط منتجاتنا حول سوق واحدة: البناء والتشييد. كل مادة نستخرجها تُعالَج في الموقع لتلبية متطلبات المقاولين ومنتجي الخرسانة ومشاريع البنية التحتية.',
+    productTitles: ['رمال مغسولة مزدوجًا','الحصى والركام','الطين والمعادن الأخرى'],
+    productBadges: ['المنتج الرئيسي','المنتج الأساسي','نشاط ثانوي'],
+    productTexts: [
+      'منتجنا الرائد. يُغسل مرتين لإزالة 99% من المواد العضوية — يوفر رمالًا أنظف وأكثر موثوقية للملاط والخرسانة والتشطيبات والبناء. توزيع حبيبي متسق في كل دفعة.',
+      'حصى مصنَّف وركام خشن من الرواسب الغرينية. يُستخدم في البناء المدني وطبقات أساس الطرق وخلطات الخرسانة وأنظمة الصرف في جميع أنحاء سانتا كاتارينا.',
+      'استخراج الطين والمعادن غير المعدنية كخط ثانوي، مع توفير خدمات الدراسات الجيولوجية لتقييم مناطق الامتياز الجديدة.'
+    ],
+    investTag: 'فرصة الاستثمار',
+    investH2: 'لماذا تستثمر في <em>MS Minérios</em>',
+    investLead: 'يُعدّ قطاع البناء والتشييد في البرازيل من أكبر القطاعات في أمريكا اللاتينية. سانتا كاتارينا من أسرع الولايات نموًا — وعملياتنا في قلب هذا الطلب.',
+    investPointTitles: ['تقنية الغسيل المزدوج','سوق البناء المدني','مرخَّص ومتوافق','بنية تحتية قابلة للتوسع'],
+    investPointTexts: [
+      'عملية الغسيل المزدوج الخاصة تزيل 99% من المواد العضوية — ميزة تقنية تؤثر مباشرة على الجودة الإنشائية للخرسانة والملاط.',
+      'تركيز 100% على المقاولين والبنّائين — أكثر قطاعات سوق المعادن البرازيلية استقرارًا وحجمًا.',
+      'جميع المواقع مسجَّلة في ANM وتحمل تراخيص بيئية سارية — مما يُقلّص المخاطر التنظيمية ويُتيح التدقيق الشفاف للمستثمرين.',
+      'أنظمة النقل والمُصنِّفات وخطوط الغسيل القائمة تتيح زيادة سريعة في الطاقة الإنتاجية دون نفقات رأسمالية ضخمة.'
+    ],
+    figuresTitle: 'أبرز الأرقام',
+    figureLabels: ['سنوات التشغيل','الوضع القانوني','شهادة الهندسة','تسجيلات CNPJ النشطة','الميزة التنافسية الرئيسية','نسبة إزالة المواد العضوية'],
+    figureVals: ['+16','نشطة (السجل الضريبي البرازيلي)','CREA-SC','3 مواقع','رمال مغسولة مزدوجًا','99%'],
+    investNote: '<strong style="color:var(--green-dark)">للمستثمرين:</strong> الوثائق الكاملة متاحة عند الطلب، بما تشمل التقارير الجيولوجية والتراخيص البيئية وسجلات ANM والبيانات المالية. نرحّب بزيارات المواقع.',
+    infraTag: 'البنية التحتية',
+    infraH2: 'عمليات على <em>مستوى عالمي</em>',
+    infraLead: 'بنية تحتية متخصصة للاستخراج والتكثيف تضمن إنتاجًا متسقًا وعالي الحجم على مدار العام.',
+    infraTitles: ['نظام الغسيل المزدوج','أنظمة النقل بالسير','التخزين والشحن','مصنع التكثيف'],
+    infraTexts: [
+      'منشأة غسيل ثنائية المرحلة تزيل 99% من المواد العضوية — الميزة التنافسية الجوهرية لمنتج الرمال الخاص بنا.',
+      'سيور نقل متعددة المراحل لضمان تدفق مستمر للمواد من واجهة الاستخراج إلى مناطق التخزين والشحن.',
+      'مستودع مغطى كبير السعة ومناطق تخزين مكشوفة تتيح مخزونًا احتياطيًا وتوصيلًا في الموعد المحدد لمواقع البناء.',
+      'معالجة في الموقع بمُصنِّفات اهتزازية وخطوط درجة المواد لضمان اتساق التوزيع الحبيبي عبر جميع أنواع المنتجات.'
+    ],
+    galleryTag: 'معرض العمليات',
+    galleryH2: 'شاهد <em>عملياتنا</em>',
+    esgTag: 'التزام ESG',
+    esgH2: 'تعدين <em>مسؤول</em>',
+    esgLead: 'الإدارة البيئية وتنمية المجتمع وشفافية الحوكمة متجذّرة في كل مرحلة من مراحل عملياتنا.',
+    esgTitles: ['التراخيص البيئية','المجتمع والوظائف المحلية','الشفافية التنظيمية'],
+    esgTexts: [
+      'جميع المواقع تحمل تراخيص بيئية سارية صادرة عن IMA-SC (المعروفة سابقًا بـ FATMA)، مع خطط إعادة تأهيل لجميع مناطق الاستخراج.',
+      'إعطاء الأولوية للعمالة المحلية، والشراكة مع بلدية أراكواري، وتطوير سلسلة التوريد الإقليمية.',
+      'امتثال كامل لمتطلبات تقارير ANM (وكالة التعدين الوطنية). سياسة الكتب المفتوحة للمستثمرين المؤهَّلين.'
+    ],
+    contactTag: 'تواصل معنا',
+    contactH2: 'ابدأ <em>حوار استثماري</em>',
+    contactLead: 'سواء كنت صندوقًا دوليًا أو مجموعة إنشاءات أو شريكًا استراتيجيًا — نحن مستعدون لفتح عملياتنا أمام عملية التدقيق الواجب.',
+    contactInfoTitles: ['العنوان','الهاتف / واتساب','البريد الإلكتروني'],
+    formTitle: 'طلب معلومات للمستثمرين',
+    formLabels: ['الاسم الأول','اسم العائلة','الشركة / الصندوق','البريد الإلكتروني','بلد المنشأ','نوع الاهتمام','الرسالة'],
+    formPlaceholders: ['الاسم','اسم العائلة','اسم الشركة','البريد الإلكتروني','','','صِف باختصار اهتمامك أو استفسارك…'],
+    formOptions: ['استثمار / شراكة','شراء منتج / اتفاقية توريد','طلب زيارة ميدانية','تحميل ملخص الشركة','أخرى'],
+    submitBtn: 'إرسال الرسالة →',
+    submitDone: 'تم الإرسال ✓',
+    footerCols: ['الشركة','المستثمرون','تواصل'],
+    footerLinks: [['من نحن','المنتجات','المعرض'],['فرصة الاستثمار','البنية التحتية','ESG'],['تواصل معنا','راسلنا','الهاتف']],
+    footerCopy: '© 2025 MS Minérios do Brasil Ltda · CNPJ 08.309.343/0001 · جميع الحقوق محفوظة',
+    selectCountry: 'اختر الدولة…'
+  }
+};
+
+function setLang(lang, btn){
+  document.querySelectorAll('.lang-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  const t = T[lang];
+  document.body.style.direction = lang==='ar' ? 'rtl' : 'ltr';
+  document.documentElement.lang = lang;
+
+  // Nav links
+  const navLinks = document.querySelectorAll('.nav-links a');
+  t.nav.forEach((txt,i)=>{ if(navLinks[i]) navLinks[i].textContent=txt; });
+
+  // Hero
+  document.querySelector('.hero-eyebrow').textContent = t.heroEyebrow;
+  document.querySelector('.hero h1').innerHTML = t.heroH1;
+  document.querySelector('.hero-desc').textContent = t.heroDesc;
+  const ctas = document.querySelectorAll('.hero-ctas a');
+  if(ctas[0]) ctas[0].textContent = t.heroCta1;
+  if(ctas[1]) ctas[1].textContent = t.heroCta2;
+  document.querySelector('.scroll-hint span').textContent = t.heroScroll;
+  const statLabels = document.querySelectorAll('.hero-stat-label');
+  t.heroStats.forEach((txt,i)=>{ if(statLabels[i]) statLabels[i].textContent=txt; });
+
+  // About
+  document.querySelector('#about .section-tag').textContent = t.aboutTag;
+  document.querySelector('#about h2').innerHTML = t.aboutH2;
+  document.querySelector('#about .section-lead').textContent = t.aboutLead;
+  document.querySelectorAll('.feature-card h4').forEach((el,i)=>{ el.textContent=t.featureTitles[i]||el.textContent; });
+  document.querySelectorAll('.feature-card p').forEach((el,i)=>{ el.textContent=t.featureTexts[i]||el.textContent; });
+
+  // Products
+  document.querySelector('#products .section-tag').textContent = t.productsTag;
+  document.querySelector('#products h2').innerHTML = t.productsH2;
+  document.querySelector('#products .section-lead').textContent = t.productsLead;
+  document.querySelectorAll('.product-badge').forEach((el,i)=>{ el.textContent=t.productBadges[i]||el.textContent; });
+  document.querySelectorAll('.product-card h3').forEach((el,i)=>{ el.textContent=t.productTitles[i]||el.textContent; });
+  document.querySelectorAll('.product-card p').forEach((el,i)=>{ el.textContent=t.productTexts[i]||el.textContent; });
+
+  // Investment
+  document.querySelector('#investment .section-tag').textContent = t.investTag;
+  document.querySelector('#investment h2').innerHTML = t.investH2;
+  document.querySelector('#investment .section-lead').textContent = t.investLead;
+  document.querySelectorAll('.invest-point h4').forEach((el,i)=>{ el.textContent=t.investPointTitles[i]||el.textContent; });
+  document.querySelectorAll('.invest-point p').forEach((el,i)=>{ el.textContent=t.investPointTexts[i]||el.textContent; });
+  document.querySelector('.invest-visual h3').textContent = t.figuresTitle;
+  document.querySelectorAll('.invest-metric-label').forEach((el,i)=>{ el.textContent=t.figureLabels[i]||el.textContent; });
+  document.querySelectorAll('.invest-metric-val').forEach((el,i)=>{ el.textContent=t.figureVals[i]||el.textContent; });
+  document.querySelector('.invest-note').innerHTML = t.investNote;
+
+  // Infrastructure
+  document.querySelector('#infrastructure .section-tag').textContent = t.infraTag;
+  document.querySelector('#infrastructure h2').innerHTML = t.infraH2;
+  document.querySelector('#infrastructure .section-lead').textContent = t.infraLead;
+  document.querySelectorAll('.infra-card h4').forEach((el,i)=>{ el.textContent=t.infraTitles[i]||el.textContent; });
+  document.querySelectorAll('.infra-card p').forEach((el,i)=>{ el.textContent=t.infraTexts[i]||el.textContent; });
+
+  // Gallery
+  document.querySelector('.gallery .section-tag').textContent = t.galleryTag;
+  document.querySelector('.gallery h2').innerHTML = t.galleryH2;
+
+  // ESG
+  document.querySelector('#esg .section-tag').textContent = t.esgTag;
+  document.querySelector('#esg h2').innerHTML = t.esgH2;
+  document.querySelector('#esg .section-lead').textContent = t.esgLead;
+  document.querySelectorAll('.esg-pill h4').forEach((el,i)=>{ el.textContent=t.esgTitles[i]||el.textContent; });
+  document.querySelectorAll('.esg-pill p').forEach((el,i)=>{ el.textContent=t.esgTexts[i]||el.textContent; });
+
+  // Contact
+  document.querySelector('#contact .section-tag').textContent = t.contactTag;
+  document.querySelector('#contact h2').innerHTML = t.contactH2;
+  document.querySelector('#contact .section-lead').textContent = t.contactLead;
+  document.querySelectorAll('.contact-item h5').forEach((el,i)=>{ el.textContent=t.contactInfoTitles[i]||el.textContent; });
+  document.querySelector('.contact-form h3').textContent = t.formTitle;
+  document.querySelectorAll('.form-group label').forEach((el,i)=>{ el.textContent=t.formLabels[i]||el.textContent; });
+  const inputs = document.querySelectorAll('.form-group input, .form-group textarea');
+  inputs.forEach((el,i)=>{ if(t.formPlaceholders[i]) el.placeholder=t.formPlaceholders[i]; });
+  const opts = document.querySelectorAll('.form-group select:last-of-type option');
+  opts.forEach((el,i)=>{ el.textContent=t.formOptions[i]||el.textContent; });
+  const countrySelect = document.querySelector('.form-group select:first-of-type option');
+  if(countrySelect) countrySelect.textContent = t.selectCountry;
+  document.querySelector('.btn-submit').textContent = t.submitBtn;
+
+  // Footer
+  document.querySelector('.footer-bottom p').textContent = t.footerCopy;
+}
+
+document.querySelectorAll('.lang-btn').forEach(btn=>{
+  btn.addEventListener('click', ()=> setLang(btn.dataset.lang, btn));
+});
+
+document.querySelector('.btn-submit').addEventListener('click',function(e){
+  e.preventDefault();
+  const lang = document.documentElement.lang || 'en';
+  this.textContent = T[lang] ? T[lang].submitDone : 'Sent ✓';
+  this.style.background='#4a7a1a';
+  setTimeout(()=>{
+    this.textContent = T[lang] ? T[lang].submitBtn : 'Send Message →';
+    this.style.background='';
+  },3000);
+});
+
+const observer=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      e.target.style.opacity='1';
+      e.target.style.transform='translateY(0)';
+    }
+  });
+},{threshold:0.12});
+
+document.querySelectorAll('.feature-card,.product-card,.infra-card,.invest-point,.esg-pill').forEach(el=>{
+  el.style.opacity='0';
+  el.style.transform='translateY(20px)';
+  el.style.transition='opacity 0.5s ease, transform 0.5s ease';
+  observer.observe(el);
+});
+</script>
+</body>
+</html>
